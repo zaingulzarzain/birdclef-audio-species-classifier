@@ -1,0 +1,41 @@
+# Root-level Git ignore for the ML and Expo project
+
+# Node / package
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Expo
+.expo/
+web-build/
+dist/
+expo-env.d.ts
+
+# Local environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Python / ML artifacts
+*.pyc
+__pycache__/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.npy
+*.npz
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.ipynb_checkpoints/
+
+# Generated Android / iOS folders
+/ios
+/android
