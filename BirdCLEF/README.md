@@ -1,19 +1,27 @@
-# Welcome to your Expo app 👋
+# BirdCLEF Audio Classifier
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A cross-platform Expo app for the BirdCLEF bird species classification project. This app lets users select audio files, visualize waveforms, and view species predictions with confidence scores.
 
-## Get started
+## What this app does
 
-1. Install dependencies
+- selects and loads audio recordings
+- visualizes audio waveform data
+- processes bird sound detections
+- displays predicted species and confidence
+
+## Run locally
+
+1. Install dependencies:
 
    ```bash
+   cd BirdCLEF
    npm install
    ```
 
-2. Start the app
+2. Start Expo:
 
    ```bash
-   npx expo start
+   npm start
    ```
 
 In the output, you'll find options to open the app in a

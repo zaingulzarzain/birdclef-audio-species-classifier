@@ -1,5 +1,6 @@
 {
-  "name": "birdclef",
+  "name": "birdclef-audio-species-classifier",
+  "displayName": "BirdCLEF Audio Classifier",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {
